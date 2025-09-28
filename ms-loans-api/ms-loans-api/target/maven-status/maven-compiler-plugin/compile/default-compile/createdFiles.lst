@@ -1,0 +1,12 @@
+cmacica\exam\ms_loans_api\Service\LoanService.class
+cmacica\exam\ms_loans_api\implementation\PricingServiceImpl.class
+cmacica\exam\ms_loans_api\model\PricingRequest$PricingRequestBuilder.class
+cmacica\exam\ms_loans_api\Controller\PricingController.class
+cmacica\exam\ms_loans_api\Repository\LoanRepository.class
+cmacica\exam\ms_loans_api\Service\PricingService.class
+cmacica\exam\ms_loans_api\Controller\LoanController.class
+cmacica\exam\ms_loans_api\model\PricingRequest.class
+cmacica\exam\ms_loans_api\model\Loans.class
+cmacica\exam\ms_loans_api\Service\WebClientConfig.class
+cmacica\exam\ms_loans_api\MsLoansApiApplication.class
+cmacica\exam\ms_loans_api\model\PricingResponse.class

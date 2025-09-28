@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ms-loans-api
+
+  r2dbc:
+    url: r2dbc:postgresql://dpg-d3c39cmmcj7s73d7nib0-a.oregon-postgres.render.com:5432/deff_database?sslMode=require
+    username: deff
+    password: hIufS6VMiH7AzsDF0aQx9hJMSHQdWxCF
+    pool:
+      enabled: true
+      initial-size: 5
+      max-size: 20
+
+  main:
+    allow-bean-definition-overriding: true
+
+logging:
+  level:
+    root: INFO
